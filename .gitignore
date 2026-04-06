@@ -1,0 +1,47 @@
+# Combined ignores for wasteBackend and wasteFrontend
+
+# wasteBackend
+wasteBackend/.phpunit.cache
+wasteBackend/node_modules
+wasteBackend/public/build
+wasteBackend/public/hot
+wasteBackend/public/storage
+wasteBackend/storage/*.key
+wasteBackend/vendor
+wasteBackend/.env
+wasteBackend/.env.backup
+wasteBackend/.env.production
+wasteBackend/.phpunit.result.cache
+wasteBackend/Homestead.json
+wasteBackend/Homestead.yaml
+wasteBackend/auth.json
+wasteBackend/npm-debug.log
+wasteBackend/yarn-error.log
+wasteBackend/.fleet
+wasteBackend/.idea
+wasteBackend/.vscode
+
+# wasteFrontend
+wasteFrontend/logs
+wasteFrontend/*.log
+wasteFrontend/npm-debug.log*
+wasteFrontend/yarn-debug.log*
+wasteFrontend/yarn-error.log*
+wasteFrontend/pnpm-debug.log*
+wasteFrontend/lerna-debug.log*
+
+wasteFrontend/node_modules
+wasteFrontend/dist
+wasteFrontend/dist-ssr
+wasteFrontend/*.local
+
+# Editor directories and files (frontend)
+wasteFrontend/.vscode/*
+!wasteFrontend/.vscode/extensions.json
+wasteFrontend/.idea
+wasteFrontend/.DS_Store
+wasteFrontend/*.suo
+wasteFrontend/*.ntvs*
+wasteFrontend/*.njsproj
+wasteFrontend/*.sln
+wasteFrontend/*.sw?
